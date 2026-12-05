@@ -1,0 +1,19 @@
+name: verify
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [20, 22, 24]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-node@39370e3970a6d050c480ffad4ff0ed4d3fdee5af # v4.1.0
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node index.cjs selftest
+      - run: node index.cjs verify
+      - name: committed findings match a fresh recompute
+        run: node index.cjs findings > /tmp/f.json && diff <(node -e "console.log(JSON.stringify(require('./record/findings.json')))") <(node -e "console.log(JSON.stringify(require('/tmp/f.json')))")

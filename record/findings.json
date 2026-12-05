@@ -1,0 +1,457 @@
+{
+ "window": {
+  "first_change": "2025-01-07T14:33:37-07:00",
+  "last_change": "2026-12-01T08:52:12-07:00",
+  "replay_start": "2025-01-01T00:00:00Z"
+ },
+ "rows": 2172,
+ "advisories_total": 1779,
+ "advisories_published": 1793,
+ "advisories_published_pre_existing_before_window": 1122,
+ "advisories_revised_after_publication": 225,
+ "revision_events": 375,
+ "advisories_removed": 4,
+ "cvss_changes": {
+  "total": 469,
+  "raised_severity": 18,
+  "lowered_severity": 16
+ },
+ "cves_added": 976,
+ "cves_removed": 76,
+ "median_days_publication_to_first_revision": 63,
+ "sectors": {
+  "Energy": 501,
+  "Water and Wastewater Systems": 48
+ },
+ "kev": {
+  "advisories_with_kev_cves": 65,
+  "list": [
+   {
+    "advisory_id": "ICSA-14-107-02",
+    "cves": [
+     "CVE-2014-0780"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-14-114-01",
+    "cves": [
+     "CVE-2014-0160"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-14-128-01",
+    "cves": [
+     "CVE-2014-0160"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-14-135-02",
+    "cves": [
+     "CVE-2014-0160"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-14-135-04",
+    "cves": [
+     "CVE-2014-0160"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-14-135-05",
+    "cves": [
+     "CVE-2014-0160"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-16-159-01",
+    "cves": [
+     "CVE-2016-4523"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-23-348-10",
+    "cves": [
+     "CVE-2023-44487",
+     "CVE-2023-4911"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-24-074-05",
+    "cves": [
+     "CVE-2023-44487",
+     "CVE-2024-21762",
+     "CVE-2024-23113"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-24-074-11",
+    "cves": [
+     "CVE-2022-41328",
+     "CVE-2022-42475",
+     "CVE-2023-27997"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-24-102-01",
+    "cves": [
+     "CVE-2024-50302",
+     "CVE-2026-31431"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-24-338-02",
+    "cves": [
+     "CVE-2024-0012",
+     "CVE-2024-3393",
+     "CVE-2024-9474",
+     "CVE-2025-0108",
+     "CVE-2025-0111"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-24-347-02",
+    "cves": [
+     "CVE-2024-0012",
+     "CVE-2024-3393",
+     "CVE-2024-9474",
+     "CVE-2025-0108",
+     "CVE-2025-0111"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-037-04",
+    "cves": [
+     "CVE-2025-0994"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-044-06",
+    "cves": [
+     "CVE-2022-42475",
+     "CVE-2023-27997",
+     "CVE-2024-21762",
+     "CVE-2025-68686"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-044-14",
+    "cves": [
+     "CVE-2023-46604"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-063-08",
+    "cves": [
+     "CVE-2025-1316"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-077-02",
+    "cves": [
+     "CVE-2025-22224",
+     "CVE-2025-22225",
+     "CVE-2025-22226"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-135-01",
+    "cves": [
+     "CVE-2025-25249",
+     "CVE-2025-59718"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-135-07",
+    "cves": [
+     "CVE-2024-54085"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-140-03",
+    "cves": [
+     "CVE-2025-41450"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-140-07",
+    "cves": [
+     "CVE-2025-32433"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-162-05",
+    "cves": [
+     "CVE-2023-44487",
+     "CVE-2023-4911",
+     "CVE-2026-31431"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-162-10",
+    "cves": [
+     "CVE-2024-8956",
+     "CVE-2024-8957"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-184-03",
+    "cves": [
+     "CVE-2025-0411"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-203-04",
+    "cves": [
+     "CVE-2023-44487",
+     "CVE-2023-5217"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-203-05",
+    "cves": [
+     "CVE-2020-11023"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-226-07",
+    "cves": [
+     "CVE-2024-50302",
+     "CVE-2024-53104",
+     "CVE-2024-53150",
+     "CVE-2024-53197"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-226-15",
+    "cves": [
+     "CVE-2024-1086",
+     "CVE-2024-36971"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-259-04",
+    "cves": [
+     "CVE-2021-40438"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-261-05",
+    "cves": [
+     "CVE-2020-2883"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-282-02",
+    "cves": [
+     "CVE-2025-20352"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-282-03",
+    "cves": [
+     "CVE-2025-20352"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-289-10",
+    "cves": [
+     "CVE-2025-6554"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-25-352-02",
+    "cves": [
+     "CVE-2025-59287"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-027-02",
+    "cves": [
+     "CVE-2019-11043"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-043-03",
+    "cves": [
+     "CVE-2025-2783"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-043-06",
+    "cves": [
+     "CVE-2025-32433"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-069-02",
+    "cves": [
+     "CVE-2025-67038"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-071-02",
+    "cves": [
+     "CVE-2025-61624",
+     "CVE-2026-24858"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-076-01",
+    "cves": [
+     "CVE-2020-11023"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-134-10",
+    "cves": [
+     "CVE-2025-39682"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-139-02",
+    "cves": [
+     "CVE-2026-0257",
+     "CVE-2026-0300"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-174-06",
+    "cves": [
+     "CVE-2026-31431",
+     "CVE-2026-46300"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-195-02",
+    "cves": [
+     "CVE-2026-31431"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-202-02",
+    "cves": [
+     "CVE-2026-0322"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-202-06",
+    "cves": [
+     "CVE-2025-10585",
+     "CVE-2025-13223"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-209-04",
+    "cves": [
+     "CVE-2025-39964",
+     "CVE-2026-31431",
+     "CVE-2026-46300"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-218-01",
+    "cves": [
+     "CVE-2025-14847"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-239-02",
+    "cves": [
+     "CVE-2019-11043"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-260-06",
+    "cves": [
+     "CVE-2026-31431"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-265-04",
+    "cves": [
+     "CVE-2026-31431"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-274-01",
+    "cves": [
+     "CVE-2023-46604"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-279-04",
+    "cves": [
+     "CVE-2026-34197"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-295-03",
+    "cves": [
+     "CVE-2026-110936"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-295-11",
+    "cves": [
+     "CVE-2025-39964"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-295-16",
+    "cves": [
+     "CVE-2026-53362"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-300-02",
+    "cves": [
+     "CVE-2023-4863"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-316-01",
+    "cves": [
+     "CVE-2026-109618",
+     "CVE-2026-109619"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-316-02",
+    "cves": [
+     "CVE-2026-111497"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-316-03",
+    "cves": [
+     "CVE-2026-111497"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-316-04",
+    "cves": [
+     "CVE-2026-111497"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-316-05",
+    "cves": [
+     "CVE-2026-109618",
+     "CVE-2026-109619"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-321-03",
+    "cves": [
+     "CVE-2026-111497"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-321-04",
+    "cves": [
+     "CVE-2026-111497"
+    ]
+   }
+  ]
+ }
+}
