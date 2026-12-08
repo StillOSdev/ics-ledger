@@ -1,13 +1,13 @@
 {
  "window": {
   "first_change": "2025-01-07T14:33:37-07:00",
-  "last_change": "2026-12-01T08:52:12-07:00",
+  "last_change": "2026-12-08T10:17:34-07:00",
   "replay_start": "2025-01-01T00:00:00Z"
  },
- "rows": 2172,
- "advisories_total": 1779,
- "advisories_published": 1793,
- "advisories_published_pre_existing_before_window": 1122,
+ "rows": 2187,
+ "advisories_total": 1788,
+ "advisories_published": 1808,
+ "advisories_published_pre_existing_before_window": 1135,
  "advisories_revised_after_publication": 225,
  "revision_events": 375,
  "advisories_removed": 4,
@@ -20,8 +20,8 @@
  "cves_removed": 76,
  "median_days_publication_to_first_revision": 63,
  "sectors": {
-  "Energy": 501,
-  "Water and Wastewater Systems": 48
+  "Energy": 506,
+  "Water and Wastewater Systems": 49
  },
  "kev": {
   "advisories_with_kev_cves": 65,
