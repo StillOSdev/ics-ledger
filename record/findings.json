@@ -1,13 +1,13 @@
 {
  "window": {
   "first_change": "2025-01-07T14:33:37-07:00",
-  "last_change": "2026-12-10T10:35:03-07:00",
+  "last_change": "2026-12-10T14:37:56-07:00",
   "replay_start": "2025-01-01T00:00:00Z"
  },
- "rows": 2193,
+ "rows": 2194,
  "advisories_total": 1794,
- "advisories_published": 1814,
- "advisories_published_pre_existing_before_window": 1135,
+ "advisories_published": 1815,
+ "advisories_published_pre_existing_before_window": 1136,
  "advisories_revised_after_publication": 225,
  "revision_events": 375,
  "advisories_removed": 4,
