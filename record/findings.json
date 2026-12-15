@@ -1,13 +1,13 @@
 {
  "window": {
   "first_change": "2025-01-07T14:33:37-07:00",
-  "last_change": "2026-12-14T13:38:22-07:00",
+  "last_change": "2026-12-15T09:53:31-07:00",
   "replay_start": "2025-01-01T00:00:00Z"
  },
- "rows": 2195,
- "advisories_total": 1794,
- "advisories_published": 1816,
- "advisories_published_pre_existing_before_window": 1137,
+ "rows": 2228,
+ "advisories_total": 1812,
+ "advisories_published": 1849,
+ "advisories_published_pre_existing_before_window": 1169,
  "advisories_revised_after_publication": 225,
  "revision_events": 375,
  "advisories_removed": 4,
@@ -20,11 +20,11 @@
  "cves_removed": 76,
  "median_days_publication_to_first_revision": 63,
  "sectors": {
-  "Energy": 510,
-  "Water and Wastewater Systems": 50
+  "Energy": 519,
+  "Water and Wastewater Systems": 51
  },
  "kev": {
-  "advisories_with_kev_cves": 65,
+  "advisories_with_kev_cves": 66,
   "list": [
    {
     "advisory_id": "ICSA-14-107-02",
@@ -393,12 +393,14 @@
    {
     "advisory_id": "ICSA-26-295-11",
     "cves": [
-     "CVE-2025-39964"
+     "CVE-2025-39964",
+     "CVE-2026-52910"
     ]
    },
    {
     "advisory_id": "ICSA-26-295-16",
     "cves": [
+     "CVE-2026-52910",
      "CVE-2026-53362"
     ]
    },
@@ -448,6 +450,12 @@
    },
    {
     "advisory_id": "ICSA-26-321-04",
+    "cves": [
+     "CVE-2026-111497"
+    ]
+   },
+   {
+    "advisory_id": "ICSA-26-349-03",
     "cves": [
      "CVE-2026-111497"
     ]
